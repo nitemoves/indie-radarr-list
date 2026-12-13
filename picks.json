@@ -1,0 +1,189 @@
+{
+  "updated": "2026-12-13",
+  "films": [
+    {
+      "imdbId": "tt36834996",
+      "title": "All of a Sudden",
+      "year": 2026,
+      "director": "Ryusuke Hamaguchi",
+      "country": "France/Japan/Germany/Belgium",
+      "distributor": "Neon",
+      "releaseDate": "2026-11-25",
+      "theaters": [
+        "Film Forum"
+      ],
+      "borderline": false,
+      "synopsis": "Virginie Efira plays the director of a nursing home outside Paris who forms a deep bond with a Japanese playwright (Tao Okamoto) facing her own mortality. Hamaguchi's quiet, conversation-driven drama about care won Best Actress at Cannes 2026 and has drawn strong reviews.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "imdbId": "tt37171180",
+      "title": "Artificial",
+      "year": 2026,
+      "director": "Luca Guadagnino",
+      "country": "USA/Italy/UK",
+      "distributor": "Neon",
+      "releaseDate": "2026-12-25",
+      "theaters": [
+        "AMC Lincoln Square 13"
+      ],
+      "borderline": true,
+      "borderlineReason": "Neon title developed at Amazon MGM; limited Dec 25, then wide Jan 8",
+      "synopsis": "Guadagnino's drama about the founding of OpenAI and the power struggles around it, with Andrew Garfield as Sam Altman, Yura Borisov as Ilya Sutskever and Ike Barinholtz as Elon Musk. It premiered at NYFF to strong reviews, some calling it a spiritual sequel to The Social Network.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "imdbId": "tt36415529",
+      "title": "Behemoth!",
+      "year": 2026,
+      "director": "Tony Gilroy",
+      "country": "USA",
+      "distributor": "Searchlight Pictures",
+      "releaseDate": "2026-12-04",
+      "theaters": [
+        "AMC Lincoln Square 13"
+      ],
+      "borderline": true,
+      "borderlineReason": "Searchlight title that opened wide (2,135 theaters) on Dec 4",
+      "synopsis": "Pedro Pascal plays a celebrated cellist who returns to Los Angeles to score films and must reckon with his ex (Olivia Wilde), a new love (Eva Victor) and his family. Tony Gilroy's drama was the NYFF Centerpiece and Pascal's performance has been widely praised.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "imdbId": "tt39328391",
+      "title": "Coward",
+      "year": 2026,
+      "director": "Lukas Dhont",
+      "country": "Belgium/France/Netherlands",
+      "distributor": "MUBI",
+      "releaseDate": "2026-12-25",
+      "theaters": [
+        "IFC Center"
+      ],
+      "borderline": false,
+      "synopsis": "A First World War drama about a hidden romance between two young Belgian soldiers, played by newcomers Emmanuel Macchia and Valentin Campagne. Dhont's third feature (after Girl and Close) played in the Cannes 2026 main competition and has been well reviewed.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "imdbId": "tt36639956",
+      "title": "Iron Boy",
+      "year": 2026,
+      "director": "Louis Clichy",
+      "country": "France/Belgium",
+      "distributor": "Sony Pictures Classics",
+      "releaseDate": "2027-01-22",
+      "theaters": [
+        "Film Forum"
+      ],
+      "borderline": false,
+      "synopsis": "Hand-drawn animation about an 11-year-old farm boy in rural France who must wear an iron brace for a spinal condition and finds music, mischief and friendship. Former Pixar animator Clichy's feature won the Un Certain Regard Special Jury Prize at Cannes 2026 and has near-unanimous raves.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "imdbId": "tt36107185",
+      "title": "La Gradiva",
+      "year": 2026,
+      "director": "Marine Atlan",
+      "country": "France",
+      "distributor": "1-2 Special",
+      "releaseDate": "2026-12-18",
+      "theaters": [
+        "IFC Center"
+      ],
+      "borderline": false,
+      "synopsis": "A class of French teenagers on a school trip to Naples and Pompeii is seized by sudden waves of desire, anger and despair among the ruins. Marine Atlan's debut won the Critics' Week Grand Prize at Cannes 2026.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "imdbId": "tt39094466",
+      "title": "Look Back",
+      "year": 2026,
+      "director": "Hirokazu Kore-eda",
+      "country": "Japan",
+      "distributor": "GKIDS",
+      "releaseDate": "2026-12-30",
+      "theaters": [
+        "IFC Center"
+      ],
+      "borderline": false,
+      "synopsis": "Kore-eda's live-action adaptation of Tatsuki Fujimoto's manga about two schoolgirls whose rivalry in drawing manga turns into a friendship and creative partnership. Starring Natsuki Deguchi and Aju Makita, it premiered in competition at Venice 2026 to warm reviews.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "imdbId": "tt25399154",
+      "title": "Rose",
+      "year": 2026,
+      "director": "Markus Schleinzer",
+      "country": "Austria/Germany",
+      "distributor": "MUBI",
+      "releaseDate": "2026-12-11",
+      "theaters": [
+        "IFC Center"
+      ],
+      "borderline": false,
+      "synopsis": "Sandra Hüller plays a 17th-century woman who disguises herself as a male soldier to claim a new life. Hüller won the Silver Bear for Best Leading Performance at Berlin 2026; the film is Austria's Oscar entry and was acclaimed by critics.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "imdbId": "tt34718200",
+      "title": "The Debut",
+      "year": 2026,
+      "director": "Jesse Eisenberg",
+      "country": "USA",
+      "distributor": "A24",
+      "releaseDate": "2026-12-11",
+      "theaters": [
+        "AMC Lincoln Square 13"
+      ],
+      "borderline": false,
+      "synopsis": "Julianne Moore plays a shy suburban housewife who lands a small part in a community-theatre musical and becomes an obsessive method actor at war with its director (Paul Giamatti). Jesse Eisenberg's comedy-drama closed the BFI London Film Festival to strong reviews; limited release now, expanding wide on Dec 25.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "imdbId": "tt34382912",
+      "title": "The Gallerist",
+      "year": 2026,
+      "director": "Cathy Yan",
+      "country": "USA",
+      "distributor": "Roadside Attractions / Vertical",
+      "releaseDate": "2026-12-04",
+      "theaters": [
+        "O Cinema South Beach"
+      ],
+      "borderline": false,
+      "synopsis": "An art-world farce in which a Miami gallerist (Natalie Portman) and her assistant (Jenna Ortega) try to sell off a sculpture that hides a corpse during Art Basel week. Sterling K. Brown, Zach Galifianakis and Da'Vine Joy Randolph co-star; it premiered at Sundance to mixed reviews.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "imdbId": "tt39150043",
+      "title": "To Hold a Mountain",
+      "year": 2026,
+      "director": "Biljana Tutorov, Petar Glomazić",
+      "country": "Serbia/France/Montenegro",
+      "distributor": "Submarine Deluxe",
+      "releaseDate": "2026-12-16",
+      "theaters": [
+        "Film Forum"
+      ],
+      "borderline": false,
+      "synopsis": "A documentary shot over seven years following a shepherd mother and her teenage daughter on Montenegro's Sinjajevina plateau as they resist a planned NATO military training ground. It won a Sundance 2026 Grand Jury Prize and is Montenegro's Oscar submission.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "imdbId": "tt35514120",
+      "title": "Werwulf",
+      "year": 2026,
+      "director": "Robert Eggers",
+      "country": "UK/USA",
+      "distributor": "Focus Features",
+      "releaseDate": "2026-12-25",
+      "theaters": [
+        "AMC Lincoln Square 13"
+      ],
+      "borderline": true,
+      "borderlineReason": "Focus Features opening wide on Dec 25 (Universal handles international)",
+      "synopsis": "Robert Eggers' medieval horror, co-written with Sjón, about a beast haunting a 13th-century English town and the cursed man (Aaron Taylor-Johnson) at its centre. Willem Dafoe and Lily-Rose Depp co-star; not yet reviewed.",
+      "addedAt": "2026-12-13"
+    }
+  ],
+  "festivals": []
+}

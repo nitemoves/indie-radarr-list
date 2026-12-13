@@ -1,5 +1,6 @@
 # indie-radarr-list
 
-Approved new independent films from O Cinema (Miami Beach), IFC Center, Film Forum, Metrograph and AMC Lincoln Square.
+New independent films found every third day by a scheduled Claude task: new releases at O Cinema (Miami Beach), IFC Center, Film Forum, Metrograph and AMC Lincoln Square (independent titles only), plus the lineups of major film festivals that just ended.
 
-`radarr.json` is a Radarr "StevenLu Custom" import list (IMDb IDs). It is updated weekly by a scheduled Claude task, and only with films approved on the review dashboard.
+- `picks.json` — the films, with descriptions. The Movie Dashboard on the Mac mini reads it; choosing Want there adds the film straight to Radarr.
+- `radarr.json` — an older Radarr list file, kept empty; no longer used.
