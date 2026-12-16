@@ -1,19 +1,112 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "note": "Festivals the Indie film picks task follows. Lineups are added to the dashboard on the first run after a festival ends (runs are every third day). 'confirmed' = dates published by the festival; otherwise expected from its usual pattern.",
   "festivals": [
-    {"name": "Sundance Film Festival 2027", "location": "Boulder, CO (first year in Boulder)", "start": "2027-01-21", "end": "2027-01-31", "confirmed": true, "url": "https://www.sundance.org/"},
-    {"name": "IFFR Rotterdam 2027", "location": "Rotterdam", "start": "2027-01-28", "end": "2027-02-07", "confirmed": true, "url": "https://iffr.com/en"},
-    {"name": "Berlinale 2027", "location": "Berlin", "start": "2027-02-10", "end": "2027-02-21", "confirmed": true, "url": "https://www.berlinale.de/en/"},
-    {"name": "SXSW Film & TV 2027", "location": "Austin, TX", "start": "2027-03-15", "end": "2027-03-21", "confirmed": true, "url": "https://www.sxsw.com/festivals/film/"},
-    {"name": "Miami Film Festival 2027", "location": "Miami", "start": "2027-04-01", "end": "2027-04-11", "confirmed": true, "url": "https://miamifilmfestival.com/"},
-    {"name": "Cannes 2027", "location": "Cannes (80th edition)", "start": "2027-05-11", "end": "2027-05-22", "confirmed": true, "url": "https://www.festival-cannes.com/en/"},
-    {"name": "Tribeca Festival 2027", "location": "New York", "start": "2027-06-03", "end": "2027-06-12", "confirmed": true, "url": "https://tribecafilm.com/festival"},
-    {"name": "Locarno 2027", "location": "Locarno (80th edition)", "start": "2027-08-04", "end": "2027-08-14", "confirmed": false, "url": "https://www.locarnofestival.ch/", "note": "Festival has considered moving to late July"},
-    {"name": "Venice 2027", "location": "Venice Lido", "start": "2027-09-01", "end": "2027-09-11", "confirmed": true, "url": "https://www.labiennale.org/en/cinema"},
-    {"name": "Telluride 2027", "location": "Telluride, CO", "start": "2027-09-03", "end": "2027-09-06", "confirmed": false, "url": "https://telluridefilmfestival.org/", "note": "Labor Day weekend; lineup revealed the day before"},
-    {"name": "TIFF 2027", "location": "Toronto", "start": "2027-09-09", "end": "2027-09-19", "confirmed": false, "url": "https://www.tiff.net/"},
-    {"name": "New York Film Festival 2027", "location": "New York (Lincoln Center)", "start": "2027-09-24", "end": "2027-10-10", "confirmed": false, "url": "https://www.filmlinc.org/nyff/"},
-    {"name": "Miami Film Festival GEMS 2027", "location": "Miami", "start": "2027-10-28", "end": "2027-11-04", "confirmed": false, "url": "https://miamifilmfestival.com/"}
+    {
+      "name": "Sundance Film Festival 2027",
+      "location": "Boulder, CO (first year in Boulder)",
+      "start": "2027-01-21",
+      "end": "2027-01-31",
+      "confirmed": true,
+      "url": "https://www.sundance.org/"
+    },
+    {
+      "name": "IFFR Rotterdam 2027",
+      "location": "Rotterdam",
+      "start": "2027-01-28",
+      "end": "2027-02-07",
+      "confirmed": true,
+      "url": "https://iffr.com/en"
+    },
+    {
+      "name": "Berlinale 2027",
+      "location": "Berlin",
+      "start": "2027-02-10",
+      "end": "2027-02-21",
+      "confirmed": true,
+      "url": "https://www.berlinale.de/en/"
+    },
+    {
+      "name": "SXSW Film & TV 2027",
+      "location": "Austin, TX",
+      "start": "2027-03-15",
+      "end": "2027-03-21",
+      "confirmed": true,
+      "url": "https://www.sxsw.com/festivals/film/"
+    },
+    {
+      "name": "Miami Film Festival 2027",
+      "location": "Miami",
+      "start": "2027-04-01",
+      "end": "2027-04-11",
+      "confirmed": true,
+      "url": "https://miamifilmfestival.com/"
+    },
+    {
+      "name": "Cannes 2027",
+      "location": "Cannes (80th edition)",
+      "start": "2027-05-11",
+      "end": "2027-05-22",
+      "confirmed": true,
+      "url": "https://www.festival-cannes.com/en/"
+    },
+    {
+      "name": "Tribeca Festival 2027",
+      "location": "New York",
+      "start": "2027-06-03",
+      "end": "2027-06-12",
+      "confirmed": true,
+      "url": "https://tribecafilm.com/festival"
+    },
+    {
+      "name": "Locarno 2027",
+      "location": "Locarno (80th edition)",
+      "start": "2027-08-04",
+      "end": "2027-08-14",
+      "confirmed": false,
+      "url": "https://www.locarnofestival.ch/",
+      "note": "Festival has considered moving to late July"
+    },
+    {
+      "name": "Venice 2027",
+      "location": "Venice Lido",
+      "start": "2027-09-01",
+      "end": "2027-09-11",
+      "confirmed": true,
+      "url": "https://www.labiennale.org/en/cinema"
+    },
+    {
+      "name": "Telluride 2027",
+      "location": "Telluride, CO",
+      "start": "2027-09-03",
+      "end": "2027-09-06",
+      "confirmed": false,
+      "url": "https://telluridefilmfestival.org/",
+      "note": "Labor Day weekend; lineup revealed the day before"
+    },
+    {
+      "name": "TIFF 2027",
+      "location": "Toronto",
+      "start": "2027-09-09",
+      "end": "2027-09-19",
+      "confirmed": false,
+      "url": "https://www.tiff.net/"
+    },
+    {
+      "name": "New York Film Festival 2027",
+      "location": "New York (Lincoln Center)",
+      "start": "2027-09-24",
+      "end": "2027-10-10",
+      "confirmed": false,
+      "url": "https://www.filmlinc.org/nyff/"
+    },
+    {
+      "name": "Miami Film Festival GEMS 2027",
+      "location": "Miami",
+      "start": "2027-10-28",
+      "end": "2027-11-04",
+      "confirmed": false,
+      "url": "https://miamifilmfestival.com/"
+    }
   ]
 }

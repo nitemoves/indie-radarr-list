@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "films": [
     {
       "imdbId": "tt36834996",
@@ -183,6 +183,53 @@
       "borderlineReason": "Focus Features opening wide on Dec 25 (Universal handles international)",
       "synopsis": "Robert Eggers' medieval horror, co-written with Sjón, about a beast haunting a 13th-century English town and the cursed man (Aaron Taylor-Johnson) at its centre. Willem Dafoe and Lily-Rose Depp co-star; not yet reviewed.",
       "addedAt": "2026-12-13"
+    },
+    {
+      "imdbId": "tt38980819",
+      "title": "The Friend's House Is Here",
+      "year": 2026,
+      "director": "Hossein Keshavarz, Maryam Ataei",
+      "country": "Iran",
+      "distributor": "Greenwich Entertainment",
+      "releaseDate": "2026-12-04",
+      "theaters": [
+        "Film Forum"
+      ],
+      "borderline": false,
+      "synopsis": "A portrait of young artists navigating Tehran's underground art scene, made clandestinely with a cast including Mahshad Bahram and Hana Mana. Hossein Keshavarz and Maryam Ataei's drama won the U.S. Dramatic Special Jury Award for Ensemble Cast at Sundance 2026 and opened at Film Forum on December 4.",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "imdbId": "tt39150922",
+      "title": "Nuisance Bear",
+      "year": 2026,
+      "director": "Gabriela Osio Vanden, Jack Weisman",
+      "country": "Canada/USA",
+      "distributor": "MUBI",
+      "releaseDate": "2026-12-04",
+      "theaters": [
+        "IFC Center"
+      ],
+      "borderline": false,
+      "synopsis": "A documentary about polar bears wandering into the town of Churchill, Manitoba, and the people and tourists who collide with them. Expanded from the directors' acclaimed short, it premiered at Sundance 2026 and opened at IFC Center on December 4 with director Q&As.",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "imdbId": "tt39163347",
+      "title": "Once Upon a Time in Harlem",
+      "year": 2026,
+      "director": "David Greaves, William Greaves",
+      "country": "USA",
+      "distributor": "Neon",
+      "releaseDate": "2026-10-16",
+      "theaters": [
+        "O Cinema South Beach",
+        "Film Forum"
+      ],
+      "borderline": true,
+      "borderlineReason": "US release was Oct 16; it is new to O Cinema South Beach (opened there Dec 11) but has been out nationally for two months.",
+      "synopsis": "A documentary built from footage William Greaves shot in 1972 of a gathering of Harlem Renaissance figures, completed decades later by his son David Greaves. It premiered at Sundance 2026, played Cannes Directors' Fortnight, and won Best Historical and Best Archival Documentary at the 2026 Critics' Choice Documentary Awards.",
+      "addedAt": "2026-12-16"
     }
   ],
   "festivals": []
