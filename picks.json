@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "films": [
     {
       "imdbId": "tt36834996",
@@ -230,6 +230,54 @@
       "borderlineReason": "US release was Oct 16; it is new to O Cinema South Beach (opened there Dec 11) but has been out nationally for two months.",
       "synopsis": "A documentary built from footage William Greaves shot in 1972 of a gathering of Harlem Renaissance figures, completed decades later by his son David Greaves. It premiered at Sundance 2026, played Cannes Directors' Fortnight, and won Best Historical and Best Archival Documentary at the 2026 Critics' Choice Documentary Awards.",
       "addedAt": "2026-12-16"
+    },
+    {
+      "imdbId": "tt39368030",
+      "title": "The Day She Returns",
+      "year": 2026,
+      "director": "Hong Sangsoo",
+      "country": "South Korea",
+      "distributor": "Cinema Guild",
+      "releaseDate": "2026-12-18",
+      "theaters": [
+        "Metrograph"
+      ],
+      "borderline": false,
+      "borderlineReason": "",
+      "synopsis": "An actress returning to work after a long break gives a series of interviews, and Hong's familiar repetitions slowly reveal what she has been through. Stars Song Seon-mi and Cho Yun-hee. Premiered in the Berlinale 2026 Panorama and played NYFF; Metrograph is showing it as its NYC theatrical premiere, on a double bill with The Day He Arrives (2011).",
+      "addedAt": "2026-12-19"
+    },
+    {
+      "imdbId": "tt37803364",
+      "title": "Possible Love",
+      "year": 2026,
+      "director": "Lee Chang-dong",
+      "country": "South Korea",
+      "distributor": "Netflix",
+      "releaseDate": "2026-10-23",
+      "theaters": [
+        "IFC Center"
+      ],
+      "borderline": true,
+      "borderlineReason": "Netflix title, already streaming since Nov 6; IFC Center run began Dec 18 (it also opens at O Cinema South Beach Jan 15).",
+      "synopsis": "Lee Chang-dong's first film in eight years, a drama starring Jeon Do-yeon, Sul Kyung-gu, Cho Yeo-jeong and Zo In-sung. It won the Silver Lion Grand Jury Prize at Venice 2026, Best Film from the Los Angeles Film Critics Association, and is South Korea's Oscar submission.",
+      "addedAt": "2026-12-19"
+    },
+    {
+      "imdbId": "tt37304295",
+      "title": "Fatherland",
+      "year": 2026,
+      "director": "Paweł Pawlikowski",
+      "country": "Germany (German-language)",
+      "distributor": "Mubi",
+      "releaseDate": "2026-10-23",
+      "theaters": [
+        "Film Forum"
+      ],
+      "borderline": true,
+      "borderlineReason": "US release was Oct 23 and it streams on Mubi from Dec 25; Film Forum lists it as ending soon.",
+      "synopsis": "Pawlikowski (Ida, Cold War) follows Thomas Mann (Hanns Zischler) and his children Erika (Sandra Hüller) and Klaus (August Diehl) as the family confronts its divided homeland after the war. Film Forum bills it as the Cannes 2026 Best Director winner.",
+      "addedAt": "2026-12-19"
     }
   ],
   "festivals": []
