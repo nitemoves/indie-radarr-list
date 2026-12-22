@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "films": [
     {
       "imdbId": "tt36834996",
@@ -278,6 +278,22 @@
       "borderlineReason": "US release was Oct 23 and it streams on Mubi from Dec 25; Film Forum lists it as ending soon.",
       "synopsis": "Pawlikowski (Ida, Cold War) follows Thomas Mann (Hanns Zischler) and his children Erika (Sandra Hüller) and Klaus (August Diehl) as the family confronts its divided homeland after the war. Film Forum bills it as the Cannes 2026 Best Director winner.",
       "addedAt": "2026-12-19"
+    },
+    {
+      "imdbId": "tt35511966",
+      "title": "La Bola Negra",
+      "year": 2026,
+      "director": "Javier Calvo, Javier Ambrossi",
+      "country": "Spain (Spanish-language)",
+      "distributor": "Netflix",
+      "releaseDate": "2026-10-16",
+      "theaters": [
+        "IFC Center"
+      ],
+      "borderline": true,
+      "borderlineReason": "US theatrical release was Oct 16 and it has streamed on Netflix since Dec 2; IFC Center lists a new run opening Dec 25.",
+      "synopsis": "Los Javis' queer epic spans three generations of men in Spain in 1932, 1937 and 2017, adapting Alberto Conejero's Lorca-inspired play, with Guitarricadelafuente, Miguel Bernardeau, Lola Dueñas and special appearances by Penélope Cruz and Glenn Close. It shared Best Director at Cannes 2026, won TIFF's People's Choice Award and the Gotham Audience Award, and has 7 Golden Globe nominations.",
+      "addedAt": "2026-12-22"
     }
   ],
   "festivals": []
