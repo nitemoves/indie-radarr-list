@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "films": [
     {
       "imdbId": "tt36834996",
@@ -294,6 +294,36 @@
       "borderlineReason": "US theatrical release was Oct 16 and it has streamed on Netflix since Dec 2; IFC Center lists a new run opening Dec 25.",
       "synopsis": "Los Javis' queer epic spans three generations of men in Spain in 1932, 1937 and 2017, adapting Alberto Conejero's Lorca-inspired play, with Guitarricadelafuente, Miguel Bernardeau, Lola Dueñas and special appearances by Penélope Cruz and Glenn Close. It shared Best Director at Cannes 2026, won TIFF's People's Choice Award and the Gotham Audience Award, and has 7 Golden Globe nominations.",
       "addedAt": "2026-12-22"
+    },
+    {
+      "imdbId": "tt41593500",
+      "title": "Rehearsals for a Revolution",
+      "year": 2026,
+      "director": "Pegah Ahangarani",
+      "country": "Czech Republic/Spain (Persian-language documentary)",
+      "distributor": "Sony Pictures Classics",
+      "releaseDate": "2027-01-08",
+      "theaters": [
+        "Film Forum"
+      ],
+      "synopsis": "Iranian actress-turned-director Pegah Ahangarani traces her own life and more than 40 years of Iranian history, from 1979 to the war that began in 2026, through five portraits of relatives and mentors and their forms of resistance. It won the L'Oeil d'Or for Best Documentary at Cannes 2026, played Telluride and TIFF, and holds 100% on Rotten Tomatoes.",
+      "addedAt": "2026-12-25"
+    },
+    {
+      "imdbId": "tt37363222",
+      "title": "Elsinore",
+      "year": 2026,
+      "director": "Simon Stone",
+      "country": "UK",
+      "distributor": "Focus Features",
+      "releaseDate": "2026-11-20",
+      "theaters": [
+        "O Cinema South Beach"
+      ],
+      "borderline": true,
+      "borderlineReason": "Focus Features specialty title that opened Nov 20 and went wide (peaked near 1,000 screens Dec 11); O Cinema South Beach runs it Jan 1-11.",
+      "synopsis": "Andrew Scott plays Ian Charleson, the Chariots of Fire actor who took over as Hamlet at the National Theatre in 1989 while gravely ill with AIDS, opposite Olivia Colman. It premiered at Telluride, opened the BFI London Film Festival, and has earned Golden Globe and Critics Choice nominations, with Scott's performance widely praised.",
+      "addedAt": "2026-12-25"
     }
   ],
   "festivals": []
