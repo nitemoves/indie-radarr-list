@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "films": [
     {
       "imdbId": "tt36834996",
@@ -324,6 +324,54 @@
       "borderlineReason": "Focus Features specialty title that opened Nov 20 and went wide (peaked near 1,000 screens Dec 11); O Cinema South Beach runs it Jan 1-11.",
       "synopsis": "Andrew Scott plays Ian Charleson, the Chariots of Fire actor who took over as Hamlet at the National Theatre in 1989 while gravely ill with AIDS, opposite Olivia Colman. It premiered at Telluride, opened the BFI London Film Festival, and has earned Golden Globe and Critics Choice nominations, with Scott's performance widely praised.",
       "addedAt": "2026-12-25"
+    },
+    {
+      "imdbId": "tt32409947",
+      "title": "Light Pillar",
+      "year": 2026,
+      "director": "Xu Zao",
+      "country": "China",
+      "distributor": "Greenwich Entertainment",
+      "releaseDate": "2027-01-08",
+      "theaters": [
+        "IFC Center"
+      ],
+      "borderline": false,
+      "borderlineReason": "",
+      "synopsis": "Hand-drawn animated debut about a janitor at a bankrupt, near-deserted film studio in northern China who is paid partly in a VR headset and drawn into a virtual world where a woman promises him a ticket to the moon. It premiered in the Berlinale's Perspectives competition and won Best Director at Pingyao.",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "imdbId": "tt22183852",
+      "title": "Tangles",
+      "year": 2026,
+      "director": "Leah Nelson",
+      "country": "USA",
+      "distributor": "Independent Film Company",
+      "releaseDate": "2027-01-15",
+      "theaters": [
+        "IFC Center"
+      ],
+      "borderline": false,
+      "borderlineReason": "",
+      "synopsis": "Animated adaptation of Sarah Leavitt's graphic memoir about a young woman who comes home to care for her mother as Alzheimer's sets in, played as a dark comedy. The voice cast includes Abbi Jacobson, Julia Louis-Dreyfus, Bryan Cranston, Seth Rogen and Sarah Silverman. It premiered at Cannes and played in Annecy's official competition and at TIFF.",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "imdbId": "tt37664358",
+      "title": "The Red Hangar",
+      "year": 2026,
+      "director": "Juan Pablo Sallato",
+      "country": "Chile",
+      "distributor": "Pragda",
+      "releaseDate": "2027-01-15",
+      "theaters": [
+        "Film Forum"
+      ],
+      "borderline": false,
+      "borderlineReason": "",
+      "synopsis": "On the eve of Chile's 1973 coup, an Air Force captain (Nicolás Zárate) is ordered to turn an academy hangar into a detention and torture center. Sallato's debut feature premiered in the Berlinale's Perspectives section, has won 25 awards on the festival circuit, and was nominated for the Goya for Best Ibero-American Film.",
+      "addedAt": "2026-12-28"
     }
   ],
   "festivals": []
