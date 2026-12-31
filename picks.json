@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "films": [
     {
       "imdbId": "tt36834996",
@@ -372,6 +372,22 @@
       "borderlineReason": "",
       "synopsis": "On the eve of Chile's 1973 coup, an Air Force captain (Nicolás Zárate) is ordered to turn an academy hangar into a detention and torture center. Sallato's debut feature premiered in the Berlinale's Perspectives section, has won 25 awards on the festival circuit, and was nominated for the Goya for Best Ibero-American Film.",
       "addedAt": "2026-12-28"
+    },
+    {
+      "imdbId": "tt37118301",
+      "title": "Minotaur",
+      "year": 2026,
+      "director": "Andrey Zvyagintsev",
+      "country": "France / Germany",
+      "distributor": "MUBI",
+      "releaseDate": "2026-11-20",
+      "theaters": [
+        "O Cinema South Beach"
+      ],
+      "borderline": false,
+      "borderlineReason": "",
+      "synopsis": "Zvyagintsev's first film in nearly a decade, shot in Latvia in exile, follows a privileged executive (Dmitriy Mazurov) and his wife (Iris Lebedeva) whose marriage and complicity unravel against the backdrop of Putin's Russia. It won the Grand Prix at Cannes 2026 and is France's Oscar entry; critics praised the performances but were split on how well its two threads cohere. MUBI opened it in US theaters Nov 20; it opens at O Cinema South Beach Jan 15.",
+      "addedAt": "2026-12-31"
     }
   ],
   "festivals": []
