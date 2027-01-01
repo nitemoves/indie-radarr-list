@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "films": [
     {
       "imdbId": "tt36834996",
@@ -388,6 +388,38 @@
       "borderlineReason": "",
       "synopsis": "Zvyagintsev's first film in nearly a decade, shot in Latvia in exile, follows a privileged executive (Dmitriy Mazurov) and his wife (Iris Lebedeva) whose marriage and complicity unravel against the backdrop of Putin's Russia. It won the Grand Prix at Cannes 2026 and is France's Oscar entry; critics praised the performances but were split on how well its two threads cohere. MUBI opened it in US theaters Nov 20; it opens at O Cinema South Beach Jan 15.",
       "addedAt": "2026-12-31"
+    },
+    {
+      "imdbId": "tt8613988",
+      "title": "The Liberation",
+      "year": 2026,
+      "director": "Guy Nattiv",
+      "country": "USA",
+      "distributor": "Bleecker Street",
+      "releaseDate": "2027-01-08",
+      "theaters": [
+        "AMC Lincoln Square 13"
+      ],
+      "borderline": true,
+      "borderlineReason": "Bleecker Street specialty title opening in select NYC theaters Jan 8 and expanding nationwide Jan 15; AMC Lincoln Square booking not confirmed (AMC site unreachable).",
+      "synopsis": "Guy Nattiv's drama, inspired by his grandmother's story, follows a woman who leaves her life to join a young spiritual leader's all-female commune. Stars Carrie Coon, Lily James, Bella Ramsey, Tracy Letts and Odessa Young. World premiere at Telluride 2026, then TIFF; reviews praised Coon's performance, though some found the cult drama uneven.",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "imdbId": "tt36770512",
+      "title": "Bunker",
+      "year": 2026,
+      "director": "Florian Zeller",
+      "country": "France, Spain",
+      "distributor": "Sony Pictures Classics",
+      "releaseDate": "2027-01-15",
+      "theaters": [
+        "AMC Lincoln Square 13"
+      ],
+      "borderline": true,
+      "borderlineReason": "Sony Pictures Classics title going nationwide Jan 15 after a December awards-qualifying run; AMC Lincoln Square booking not confirmed (AMC site unreachable).",
+      "synopsis": "Florian Zeller's psychological thriller about an architect building a survival bunker for a tech billionaire as his own marriage comes under pressure. Stars Javier Bardem, Penélope Cruz and Paul Dano. Premiered at Venice 2026, then TIFF, Zurich and London; reviews were mixed, calling it stylish but caught between satire and suspense.",
+      "addedAt": "2027-01-01"
     }
   ],
   "festivals": []
